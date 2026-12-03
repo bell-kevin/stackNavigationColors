@@ -19,5 +19,8 @@
   "devDependencies": {
     "@babel/core": "^7.29.6"
   },
-  "private": true
+  "private": true,
+  "overrides": {
+    "minimatch@^10.0.0": "^11.0.10"
+  }
 }
